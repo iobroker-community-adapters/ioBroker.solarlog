@@ -101,6 +101,7 @@
     ],
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": false,
     "compact": true,
     "icon": "solarlog.png",
     "adminUI": {
